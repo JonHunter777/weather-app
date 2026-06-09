@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="bg-layer" id="bgA"></div>
+  <div class="bg-layer" id="bgB"></div>
+  <div class="bg-scrim"></div>
+
+  
+  <canvas id="rain"></canvas>
+
+ 
+
+
+  <main class="grid" id="grid">
+    
+    <section class="card card--city" id="cardCity">
+      <div class="card__label">Місто</div>
+      <form class="search" id="searchForm" autocomplete="off">
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input class="search__input" id="cityInput" type="text" placeholder="Знайти місто…" aria-label="Пошук міста">
+      </form>
+      <div class="city">
+        <div class="city__name" id="cityName"></div>
+        <div class="city__country" id="cityCountry"></div>
+      </div>
+    </section>
+
+   
+    <section class="card card--weather" id="cardWeather">
+      <div class="card__label">Погода</div>
+      <div class="weather">
+        <div class="weather__icon" id="weatherIcon"></div>
+        <div class="weather__main">
+          <div class="weather__temp" id="temp"></div>
+          <div class="weather__desc" id="desc"></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="card card--time" id="cardTime">
+      <div class="card__label">Час</div>
+      <div class="clock" id="clock"></div>
+      <div class="clock__date" id="date"></div>
+      <div class="clock__zone" id="zone"></div>
+    </section>
+
+    
+    <section class="card card--air" id="cardAir">
+      <div class="card__label">Повітря</div>
+      <div class="air">
+        <div class="air__index" id="aqiValue"></div>
+        <div class="air__scale" id="aqiScale">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="air__status" id="aqiStatus"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
